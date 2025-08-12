@@ -1,0 +1,4 @@
+Class 0: Precision=0.9501, Recall=0.9465, F1=0.9483
+Class 1: Precision=0.7892, Recall=0.8013, F1=0.7952
+
+Accuracy: 0.9175
